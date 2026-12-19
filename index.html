@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Matematik 11 · Maarif Soru Atölyesi</title>
+<meta name="claude:search" content="11. sınıf matematik Maarif müfredatı için sonsuz soru üreten alıştırma sitesi. İstatistik, değişkenler, dörtgenler, çember ve trigonometri soruları tohumlu üreteçlerle her sette değişir; animasyonlu şekiller, adımlı çözüm ve yanlış defteri vardır. Koyu temalı, altın ve yeşil vurgulu bir test uygulaması gibi görünür.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,700;1,500&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e1512;--pn:#15201b;--ln:#27382f;--tx:#e8efe9;--mu:#8fa498;--au:#d9ad4f;--gr:#43c28b;--rd:#e2735f;color-scheme:dark;box-sizing:border-box;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 'Instrument Sans',system-ui,sans-serif;min-height:100vh}
+.w{max-width:860px;margin:auto;padding:14px}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+h1{font:700 24px/1.1 Fraunces,Georgia,serif;margin:0;border-left:4px solid var(--au);padding-left:12px}h1 small{display:block;font:400 13px 'Instrument Sans',sans-serif;color:var(--mu);margin-top:3px}
+.b{min-height:48px;padding:0 18px;border-radius:10px;border:1.5px solid var(--ln);background:var(--pn);color:var(--tx);font:600 15px 'Instrument Sans',sans-serif;cursor:pointer;touch-action:manipulation;transition:border-color .2s,transform .15s}
+.b:hover{border-color:var(--au)}.b:active{transform:scale(.97)}.b.p{background:var(--au);border-color:var(--au);color:#1b1708}.b.sm{min-height:40px;padding:0 12px}
+.b span{background:var(--gr);color:#07150e;border-radius:20px;padding:1px 8px;margin-left:6px;font-size:13px}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--gr);outline-offset:2px}
+.tb{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
+.c{min-height:44px;padding:0 14px;border-radius:22px;border:1.5px solid var(--ln);background:transparent;color:var(--mu);font:600 14px 'Instrument Sans',sans-serif;cursor:pointer}
+.c.on{border-color:var(--gr);color:var(--tx);background:rgba(67,194,139,.12)}
+select,input{min-height:44px;border-radius:10px;border:1.5px solid var(--ln);background:var(--pn);color:var(--tx);padding:0 10px;font:600 14px 'Instrument Sans',sans-serif}input{width:130px}
+.dots{display:flex;gap:6px;margin-bottom:10px}.dots i{flex:1;height:6px;border-radius:3px;background:var(--ln);transition:background .3s}.dots i.g{background:var(--gr)}.dots i.x{background:var(--rd)}.dots i.n{background:var(--au)}
+.cd{position:relative;background:var(--pn);border:1px solid var(--ln);border-radius:18px;padding:20px 18px;overflow:hidden}
+.cd::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,var(--au),var(--gr))}
+.cd.in{animation:in .5s cubic-bezier(.2,.8,.2,1)}@keyframes in{from{opacity:0;transform:translateX(26px)}}
+.cd.win{animation:glow .9s ease}.cd.lose{animation:shk .45s ease}
+@keyframes glow{40%{box-shadow:0 0 0 3px rgba(67,194,139,.5),0 0 34px rgba(67,194,139,.35)}}
+@keyframes shk{20%{transform:translateX(-5px)}45%{transform:translateX(5px)}70%{transform:translateX(-3px)}}
+.tg{display:flex;flex-wrap:wrap;gap:8px;font-size:13px;margin-bottom:8px}.tg span{padding:2px 10px;border-radius:6px;border:1px solid var(--ln);color:var(--mu)}
+.tg .t{color:var(--au);border-color:rgba(217,173,79,.4)}.tg .k{border-color:transparent;padding-left:0}.d1{color:var(--gr)!important}.d2{color:var(--au)!important}.d3{color:var(--rd)!important}
+.q{font:500 21px/1.6 Fraunces,Georgia,serif;margin:10px 0 16px}.q b{color:var(--au)}
+.f{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.2;margin:0 2px;font-size:.92em}.f i{font-style:normal;padding:0 3px}.f i:first-child{border-bottom:1.5px solid currentColor}
+em{font-style:italic;font-family:Fraunces,serif}
+.sv svg{display:block;margin:auto;width:100%;max-width:420px;max-height:230px}
+svg line,svg path{fill:none;stroke:var(--tx);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}svg circle{fill:none;stroke:var(--mu);stroke-width:2}
+svg .sh,svg .cr{stroke:var(--au)}svg .hd{stroke:var(--gr)}svg .mk{stroke-width:1.5}svg .ax{stroke:var(--ln)}svg .rd{stroke:var(--gr);stroke-width:3}svg circle.dt{fill:var(--gr);stroke:none}
+svg path.fl{fill:rgba(217,173,79,.15);stroke:none}svg path.am{stroke:var(--gr);stroke-width:2.5}
+svg .lb{fill:var(--tx);stroke:none;font:600 14px Fraunces,serif;font-style:italic}
+.dr{stroke-dasharray:1;stroke-dashoffset:1;animation:dr .9s ease forwards;animation-delay:var(--t,0s)}.sl{animation-duration:1.4s;animation-timing-function:cubic-bezier(.3,.7,.2,1)}@keyframes dr{to{stroke-dashoffset:0}}
+.fi{opacity:0;animation:fi .6s ease forwards;animation-delay:var(--t,0s)}@keyframes fi{to{opacity:1}}
+.swp{transform-origin:120px 120px;animation:sw 1.4s cubic-bezier(.3,.7,.2,1) forwards}@keyframes sw{to{transform:rotate(var(--a))}}
+.os{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.o{display:flex;align-items:center;gap:12px;min-height:60px;padding:8px 14px;border-radius:12px;border:1.5px solid var(--ln);background:var(--bg);color:var(--tx);font:500 20px Fraunces,Georgia,serif;text-align:left;cursor:pointer;touch-action:manipulation;transition:border-color .2s,background .3s,transform .15s}
+.o b{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:600 14px 'Instrument Sans',sans-serif;border:1.5px solid var(--au);color:var(--au)}
+.o:hover{border-color:var(--au)}.o:active{transform:scale(.98)}.o.ok{border-color:var(--gr);background:rgba(67,194,139,.15)}.o.ok b{background:var(--gr);border-color:var(--gr);color:#07150e}.o.bad{border-color:var(--rd);background:rgba(226,115,95,.13)}.o.bad b{border-color:var(--rd);color:var(--rd)}
+.vd{margin:16px 0 8px;font:700 19px Fraunces,serif}.vd.g{color:var(--gr)}.vd.x{color:var(--rd)}
+.sol{border-left:3px solid var(--gr);padding:2px 0 2px 14px;margin:8px 0 16px}.sol h3{margin:0 0 6px;font:600 14px 'Instrument Sans',sans-serif;color:var(--mu)}.sol p{margin:6px 0}
+.st{opacity:0;animation:fi .5s ease forwards;animation-delay:calc(var(--i)*.4s + .2s)}
+.nx{width:100%}
+.sm2{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:10px 0}.sm2 svg{width:120px;height:120px;flex:none}.sm2 circle{stroke-width:9;fill:none}.sm2 text{fill:var(--tx);font:700 26px Fraunces,serif;text-anchor:middle}
+.rg{stroke:var(--gr);stroke-linecap:round;stroke-dasharray:100;animation:rg 1.3s ease-out}@keyframes rg{from{stroke-dashoffset:100}}
+.bt{display:grid;grid-template-columns:150px 1fr 40px;gap:8px;align-items:center;font-size:14px;margin:6px 0}.bt div{height:8px;background:var(--ln);border-radius:4px;overflow:hidden}.bt div i{display:block;height:100%;background:linear-gradient(90deg,var(--au),var(--gr));animation:gw 1s ease-out}@keyframes gw{from{width:0}}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.row .b{flex:1;min-width:150px}
+.li{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--ln)}.li p{margin:2px 0;font-size:15px}.li .t{color:var(--au);font-size:13px}
+h2{font:700 22px Fraunces,serif;margin:0 0 8px}
+@media(max-width:560px){.os{grid-template-columns:1fr}.q{font-size:19px}.bt{grid-template-columns:100px 1fr 36px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.dr{stroke-dashoffset:0}.fi,.st{opacity:1}.swp{transform:rotate(var(--a))}}
+.hb{display:flex;gap:8px;flex-wrap:wrap}
+.ov{position:fixed;inset:0;background:rgba(5,9,7,.8);display:none;place-items:center;padding:14px;z-index:20}.ov.on{display:grid}
+.md{width:100%;max-width:440px;max-height:92vh;overflow:auto;background:var(--pn);border:1px solid var(--ln);border-radius:18px;padding:20px 18px;position:relative}.md::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,var(--au),var(--gr))}
+.md label{display:block;font-size:13px;color:var(--mu);margin:12px 0 4px}.md input,.md select{width:100%}.md .p2{color:var(--mu);font-size:13px;margin:10px 0 0}
+.code{font:700 38px Fraunces,serif;letter-spacing:.22em;color:var(--au);text-align:center;margin:6px 0}
+.er{color:var(--rd);font-size:14px;margin-top:8px}.pr{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--ln)}
+#nb{position:fixed;left:50%;transform:translateX(-50%);top:calc(env(safe-area-inset-top,0px) + 8px);z-index:30;padding:9px 16px;border-radius:10px;background:var(--rd);color:#1a0c08;font-weight:600;display:none;max-width:92vw;text-align:center}#nb.g{background:var(--gr);color:#07150e}
+.sb{display:flex;gap:8px;margin-bottom:10px}.sb div{flex:1;min-width:0;padding:8px 12px;border-radius:12px;border:1.5px solid var(--ln);background:var(--pn);display:flex;justify-content:space-between;align-items:center;gap:6px}.sb span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.sb b{font:700 22px Fraunces,serif;color:var(--gr)}.sb b.neg{color:var(--rd)}.sb .me{border-color:var(--au)}.sb .dn{opacity:.55}
+.tm{height:6px;background:var(--ln);border-radius:3px;overflow:hidden;margin-bottom:10px}.tm i{display:block;height:100%;background:linear-gradient(90deg,var(--gr),var(--au));transition:width .3s linear}
+.o.sel{border-color:var(--au);background:rgba(217,173,79,.12)}.o.dis{pointer-events:none}body.onl #tb{display:none}
+</style></head><body><div class=w>
+<header class=bar><h1>Matematik 11<small>Maarif Müfredatı · Soru Atölyesi</small></h1><div class=hb><button class=b id=ob>Online Oda</button><button class=b id=bk>Yanlış defteri<span id=bn>0</span></button></div></header>
+<section class=tb id=tb></section><main id=m></main></div>
+<script>
+const $=s=>document.querySelector(s),m=$('#m');
+const gcd=(a,b)=>b?gcd(b,a%b):Math.abs(a);
+const sq=(a,b)=>`<span class=f><i>${a}</i><i>${b}</i></span>`;
+const fr=(n,d,u='')=>{if(d<0){n=-n;d=-d}const g=gcd(n,d)||1;n/=g;d/=g;const s=n<0?'−':'',k=Math.abs(n);if(!k)return'0';const t=(k===1&&u)?u:k+u;return d===1?s+t:s+sq(t,d)};
+const mkR=seed=>{let a=seed>>>0;const r=()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+r.i=(x,y)=>x+Math.floor(r()*(y-x+1));r.p=x=>x[Math.floor(r()*x.length)];r.s=x=>{x=x.slice();for(let i=x.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[x[i],x[j]]=[x[j],x[i]]}return x};return r};
+const nm=(v,f=x=>''+x)=>{const o=[];[v+1,v-1,v+2,v-2,v*2,v/2,v+10,v-10,v+5,v-5,v+3,Math.round(v*1.5)].forEach(x=>{if(x>0&&Number.isInteger(x)&&x!==v&&!o.includes(x))o.push(x)});return o.map(f)};
+function mc(r,a,w){const s=[a];w.forEach(x=>{x=''+x;if(!s.includes(x)&&s.length<4&&!/NaN|undefined/.test(x))s.push(x)});let k=1;while(s.length<4){const n=Number(a);s.push(isNaN(n)?'—'+k:''+(n+k));k++}const o=r.s(s);return{o,ai:o.indexOf(a)}}
+const ex=(a,b)=>`${a==1?'':a}<em>x</em>${b?(b<0?'−':'+')+Math.abs(b):''}`;
+const TR=[[3,4,5],[5,12,13],[8,15,17],[7,24,25]];
+/* --- SVG yardımcıları --- */
+const SV=(h,x,w=260)=>`<svg viewBox="0 0 ${w} ${h}" role=img>${x}</svg>`;
+const L=(a,b,c,d,t=0,cl='')=>`<line pathLength=1 class="dr ${cl}" style="--t:${t}s" x1=${a} y1=${b} x2=${c} y2=${d} />`;
+const P=(d,t=0,cl='')=>`<path pathLength=1 class="dr ${cl}" style="--t:${t}s" d="${d}"/>`;
+const T=(x,y,s,t=1)=>`<text class="lb fi" style="--t:${t}s" x=${x} y=${y} text-anchor=middle>${s}</text>`;
+const poly=(p,t=0)=>{const d='M'+p.map(q=>q.join(' ')).join('L')+'Z';return`<path class="fl fi" style="--t:${t+.8}s" d="${d}"/>`+P(d,t,'sh')};
+const ra=(x,y,a,b,t)=>P(`M${x+a*9} ${y}l0 ${b*9}l${-a*9} 0`,t,'mk');
+const ag=(p,q)=>Math.atan2(-(q[1]-p[1]),q[0]-p[0])*180/Math.PI;
+const AR=(p,q,s,rad,t,txt)=>{const a=ag(p,q),b=ag(p,s),df=((b-a+540)%360)-180,f=(g,k)=>[p[0]+k*Math.cos(g*Math.PI/180),p[1]-k*Math.sin(g*Math.PI/180)].map(v=>v.toFixed(1)),e=f(a+df,rad),h=f(a+df/2,rad+14);return P(`M${f(a,rad)}A${rad} ${rad} 0 0 ${df>0?0:1} ${e}`,t,'am')+T(h[0],+h[1]+4,txt,t+.5)};
+const paraSv=(l,hd=1)=>SV(165,poly([[40,130],[190,130],[240,50],[90,50]])+(hd?L(90,50,90,130,1.2,'hd')+ra(90,130,1,-1,2):'')+T(115,150,l.b||'')+T(76,95,l.h||'',2.1)+T(236,100,l.s||'',1.5)+(l.a?T(58,122,l.a,1.5)+T(176,122,l.c,1.6):''));
+const rhSv=(p,q,l1,l2)=>{const s=Math.max(p,q),w=100*p/s,h=62*q/s;return SV(160,poly([[130-w,80],[130,80-h],[130+w,80],[130,80+h]])+L(130-w,80,130+w,80,1,'hd')+L(130,80-h,130,80+h,1.5,'hd')+T(130+w*.55,70,l1,2.2)+T(152,80+h*.55,l2,2.4))};
+const cc=(R,cx,cy)=>g=>[cx+R*Math.cos(g*Math.PI/180),cy-R*Math.sin(g*Math.PI/180)].map(v=>+v.toFixed(1));
+const cir=(cx,cy,R)=>`<circle pathLength=1 class="dr cr" cx=${cx} cy=${cy} r=${R}/>`;
+const pl=(p,l,t,dx=0,dy=-8)=>T(p[0]+dx,p[1]+dy,l,t);
+function uSv(g,lab){const c=120,R=86,e=((g%360)+360)%360||360,rad=e*Math.PI/180,ea=Math.min(e,359.9)*Math.PI/180,ex=c+26*Math.cos(ea),ey=c-26*Math.sin(ea),h=e/2*Math.PI/180;
+return SV(240,L(14,c,226,c,0,'ax')+L(c,14,c,226,0,'ax')+cir(c,c,R)+`<g class=swp style="--a:${-g}deg"><line x1=120 y1=120 x2=206 y2=120 class=rd /><circle class=dt cx=206 cy=120 r=5 /></g>`+P(`M${c+26} ${c}A26 26 0 ${e>180?1:0} 0 ${ex.toFixed(1)} ${ey.toFixed(1)}`,0,'am sl')+T(c+46*Math.cos(h)+(Math.cos(h)<0?-8:8),c-46*Math.sin(h)+4,lab,1.3)+T(226,c-6,'x',0)+T(c+8,24,'y',0),240)}
+/* --- İSTATİSTİK --- */
+const ctx=[['Bir basketbolcunun son # maçta attığı sayılar'],['Bir fırında # günde satılan simit adedi'],['Bir öğrencinin # denemede çözdüğü soru sayıları'],['Bir bisikletçinin # günde gittiği mesafeler (km)'],['Bir kafede # gün boyunca satılan çay sayıları'],['Bir fidanlığın # haftada sattığı fidan adedi']];
+function ist1(r,d){const n=r.i(5,5+d),M=r.i(20,50),v=[];for(let i=0;i<n>>1;i++){const x=r.i(1,6+4*d);v.push(M-x,M+x)}if(n%2)v.push(M);const s=r.s(v);
+return{k:'Aritmetik ortalamayı hesaplar',q:`${r.p(ctx)[0].replace('#',n)}: <b>${s.join(', ')}</b>. Bu veri grubunun aritmetik ortalaması kaçtır?`,a:''+M,w:nm(M),st:[`Terimlerin toplamı: ${s.join(' + ')} = <b>${M*n}</b>`,`Terim sayısı ${n} olduğundan ortalama = ${M*n} ÷ ${n} = <b>${M}</b>`]}}
+function ist2(r,d){const n=r.p([5,7,9]),u=new Set;while(u.size<n)u.add(r.i(5,40+10*d));const v=[...u],s=v.slice().sort((a,b)=>a-b),h=r.s(v),mi=n>>1;
+if(r()<.5)return{k:'Ortanca (medyan) değerini bulur',q:`Bir veri grubu: <b>${h.join(', ')}</b>. Ortanca (medyan) değeri kaçtır?`,a:''+s[mi],w:[s[mi+1],s[mi-1],Math.round(v.reduce((x,y)=>x+y)/n),s[n-1]],st:[`Küçükten büyüğe sıralanır: ${s.join(', ')}`,`${n} terim vardır; ortadaki ${mi+1}. terim <b>${s[mi]}</b>`]};
+const g=s[n-1]-s[0];return{k:'Açıklığı (range) hesaplar',q:`Bir veri grubu: <b>${h.join(', ')}</b>. Bu veri grubunun açıklığı kaçtır?`,a:''+g,w:[...nm(g),s[n-1]],st:[`En büyük değer ${s[n-1]}, en küçük değer ${s[0]}`,`Açıklık = en büyük − en küçük = ${s[n-1]} − ${s[0]} = <b>${g}</b>`]}}
+function ist3(r,d){const sd=d>1&&r()<.55,M=r.i(30,50);let a,b;if(sd)[a,b]=r.p([[1,7],[2,14],[3,21],[7,17],[4,28]]);else{a=r.i(1,6);b=a+2*r.i(1,3)}
+const va=(a*a+b*b)/2,A=sd?Math.sqrt(va):va,v=r.s([M-a,M+a,M-b,M+b]);
+return{k:'Standart sapma ve varyansı yorumlar',q:`Bir veri grubu: <b>${v.join(', ')}</b>. Bu veri grubunun ${sd?'standart sapması':'varyansı'} kaçtır?`,a:''+A,w:[...nm(A),2*va,va],st:[`Ortalama = ${4*M} ÷ 4 = <b>${M}</b>; sapmalar: −${b}, −${a}, ${a}, ${b}`,`Sapmaların kareleri toplamı = ${b*b} + ${a*a} + ${a*a} + ${b*b} = ${2*a*a+2*b*b}`,`Varyans = ${2*a*a+2*b*b} ÷ 4 = <b>${va}</b>`+(sd?`; standart sapma = √${va} = <b>${A}</b>`:'')]}}
+function ist4(r,d){const n=r.i(4,5+d),v=[];for(let i=0;i<n-1;i++)v.push(r.i(8,30));const s=v.reduce((x,y)=>x+y);let x=r.i(8,30);x+=(n-(s+x)%n)%n;const M=(s+x)/n;
+return{k:'Ortalama bilgisinden eksik veriyi bulur',q:`Aritmetik ortalaması <b>${M}</b> olan ${n} terimli bir veri grubunun ${n-1} terimi <b>${r.s(v).join(', ')}</b> olduğuna göre kalan terim kaçtır?`,a:''+x,w:nm(x),st:[`Toplam = ortalama × terim sayısı = ${M} × ${n} = <b>${M*n}</b>`,`Bilinen terimlerin toplamı ${s}; kalan terim = ${M*n} − ${s} = <b>${x}</b>`]}}
+/* --- DEĞİŞKENLER --- */
+const KN={nitel:['nitel',['göz rengi','doğum yeri','kan grubu','tuttuğu takım','en sevdiği ders','okula geliş şekli','telefon markası']],kes:['nicel kesikli',['kardeş sayısı','sınıftaki öğrenci sayısı','haftada okunan kitap sayısı','cüzdandaki banknot sayısı','bir yılda yapılan seyahat sayısı','ailedeki birey sayısı']],sur:['nicel sürekli',['boy uzunluğu','vücut ağırlığı','bir koşucunun bitirme süresi','günlük ortalama sıcaklık','bir yolun uzunluğu','aylık yağış miktarı']]};
+const DEF=['Nitel değişken sayısal değil, kategori belirtir.','Nicel kesikli değişken sayarak elde edilir; yalnızca belirli değerler alır.','Nicel sürekli değişken ölçmeyle elde edilir; bir aralıktaki her değeri alabilir.'];
+function nit1(r){const k=r.p(['nitel','kes','sur']),o=['nitel','kes','sur'].filter(x=>x!=k),a=r.p(KN[k][1]);
+return{k:'Nitel ve nicel değişkenleri ayırt eder',q:`Aşağıdakilerden hangisi <b>${KN[k][0]}</b> bir değişkendir?`,a:a[0].toUpperCase()+a.slice(1),w:r.s([...KN[o[0]][1],...KN[o[1]][1]]).map(x=>x[0].toUpperCase()+x.slice(1)),st:[DEF[['nitel','kes','sur'].indexOf(k)],`“${a}” bu tanıma uyar; diğer seçenekler başka türdendir.`]}}
+function nit2(r){const ks=Array.from({length:5},()=>r.p(['nitel','kes','sur'])),us={nitel:r.s(KN.nitel[1]),kes:r.s(KN.kes[1]),sur:r.s(KN.sur[1])},it=ks.map(k=>us[k].pop()),c=ks.filter(k=>k!='nitel').length;
+return{k:'Değişken türlerini sınıflandırır',q:`Bir ankette şu değişkenler incelenmiştir: <b>${it.join('; ')}</b>. Bunlardan kaç tanesi nicel (sayısal) bir değişkendir?`,a:''+c,w:[0,1,2,3,4,5].filter(x=>x!=c),st:ks.map((k,i)=>`${it[i]} → ${KN[k][0]}`).concat(`Nicel olanlar: <b>${c}</b> tane`)}}
+/* --- DÖRTGENLER --- */
+function dor1(r,d){const a=r.i(6,14+4*d),b=r.i(4,10)*2,h=r.i(3,8+2*d),u=r.p([['cm','cm²'],['m','m²']]);
+if(d>1&&r()<.5){const A=a*b/2;return{k:'Paralelkenarın alanını hesaplar',q:`Komşu kenar uzunlukları ${a} ${u[0]} ve ${b} ${u[0]}, aralarındaki dar açı 30° olan paralelkenarın alanı kaç ${u[1]}'dir?`,sv:paraSv({b:a,s:b,h:'h',a:'30°',c:''}),a:''+A,w:[...nm(A),a*b],st:[`Yükseklik h = ${b} · sin30° = ${b/2}`,`Alan = taban × yükseklik = ${a} · ${b/2} = <b>${A}</b>`]}}
+return{k:'Paralelkenarın alanını hesaplar',q:`Tabanı ${a} ${u[0]}, bu tabana ait yüksekliği ${h} ${u[0]} olan paralelkenar biçimli bir arsanın alanı kaç ${u[1]}'dir?`,sv:paraSv({b:a+' '+u[0],h:h+' '+u[0]}),a:''+a*h,w:[...nm(a*h),a+h],st:[`Paralelkenarın alanı = taban × yükseklik`,`${a} · ${h} = <b>${a*h}</b>`]}}
+function dor2(r,d){const [x,y,z]=r.p(TR),k=r.i(1,3),p=x*k,q=y*k,pe=r()<.5;
+return{k:'Eşkenar dörtgenin köşegen özelliklerini kullanır',q:`Köşegen uzunlukları ${2*p} cm ve ${2*q} cm olan eşkenar dörtgenin ${pe?'çevresi':'alanı'} kaç cm${pe?'':'²'}'dir?`,sv:rhSv(p,q,2*p,2*q),a:''+(pe?4*z*k:2*p*q),w:pe?[...nm(4*z*k),2*p*q]:[...nm(2*p*q),4*z*k],st:[`Köşegenler birbirini dik ortalar: yarım köşegenler ${p} ve ${q}`,pe?`Kenar = √(${p}² + ${q}²) = ${z*k}; çevre = 4 · ${z*k} = <b>${4*z*k}</b>`:`Alan = (köşegenler çarpımı) ÷ 2 = ${2*p} · ${2*q} ÷ 2 = <b>${2*p*q}</b>`]}}
+function dor3(r,d){const c=r.i(4,10),a=c+2*r.i(1,5),h=r.i(3,10),al=r()<.6,v=al?(a+c)*h/2:(a+c)/2;
+return{k:'Yamuğun alanı ve orta tabanını hesaplar',q:`Paralel kenarları ${a} cm ve ${c} cm olan bir yamuğun ${al?`yüksekliği ${h} cm ise alanı kaç cm²`:'orta taban uzunluğu kaç cm'}'dir?`,sv:SV(165,poly([[30,130],[220,130],[170,50],[80,50]])+L(80,50,80,130,1.2,'hd')+ra(80,130,1,-1,2)+T(125,150,a+' cm')+T(125,42,c+' cm',.5)+(al?T(66,95,h+' cm',2.1):'')),a:''+v,w:[...nm(v),a*h],st:al?[`Alan = (a + c) · h ÷ 2`,`(${a} + ${c}) · ${h} ÷ 2 = <b>${v}</b>`]:[`Orta taban = (a + c) ÷ 2`,`(${a} + ${c}) ÷ 2 = <b>${v}</b>`]}}
+function dor4(r,d){const [x,y,z]=r.p(TR),k=r.i(1,3),a=x*k,b=y*k,c=z*k,f=r()<.6;
+return{k:'Dikdörtgenin köşegen ve çevre ilişkisini kullanır',q:f?`Kenar uzunlukları ${a} cm ve ${b} cm olan dikdörtgenin köşegen uzunluğu kaç cm'dir?`:`Bir kenarı ${a} cm, köşegeni ${c} cm olan dikdörtgenin çevresi kaç cm'dir?`,sv:SV(160,poly([[40,30],[220,30],[220,130],[40,130]])+L(40,30,220,130,1,'hd')+T(130,148,a+' cm')+T(238,84,f?b+' cm':'?',1.3)+T(120,66,f?'?':c+' cm',2)),a:''+(f?c:2*(a+b)),w:f?[...nm(c),a+b]:[...nm(2*(a+b)),a+b],st:f?[`Köşegen, dik üçgenin hipotenüsüdür`,`√(${a}² + ${b}²) = √${a*a+b*b} = <b>${c}</b>`]:[`Diğer kenar = √(${c}² − ${a}²) = ${b}`,`Çevre = 2 · (${a} + ${b}) = <b>${2*(a+b)}</b>`]}}
+function dor5(r,d){let x,a1,a2,b1,b2,A,B;do{x=r.i(10,30);a1=r.i(1,3);a2=r.i(2,4);b1=r.i(-10,20);b2=180-(a1+a2)*x-b1;A=a1*x+b1;B=a2*x+b2}while(A<30||A>150||B<30||B>150||!b1||!b2);
+return{k:'Paralelkenarın açı özelliklerini kullanır',q:`ABCD paralelkenarında m(∠A) = (${ex(a1,b1)})° ve m(∠B) = (${ex(a2,b2)})° olduğuna göre m(∠A) kaç derecedir?`,sv:paraSv({a:'A',c:'B'},0),a:''+A,w:[B,x,...nm(A)],st:[`Komşu açılar bütünlerdir: (${ex(a1,b1)}) + (${ex(a2,b2)}) = 180`,`${a1+a2}<em>x</em> ${b1+b2<0?'−':'+'} ${Math.abs(b1+b2)} = 180 ⇒ <em>x</em> = ${x}`,`m(∠A) = ${a1}·${x} ${b1<0?'−':'+'} ${Math.abs(b1)} = <b>${A}</b>°`]}}
+/* --- ÇEMBER VE DAİRE --- */
+function cem1(r,d){const c2m=r()<.5,th=r.i(5,16)*10,al=th/2,cx=130,cy=95,pt=cc(78,cx,cy),A=pt(90+th/2),B=pt(90-th/2),C=pt(270),O=[cx,cy];
+const sv=SV(190,cir(cx,cy,78)+L(...O,...A,.8)+L(...O,...B,.8)+L(...A,...C,1.6)+L(...B,...C,1.6)+AR(O,A,B,20,1.2,c2m?'x':th+'°')+AR(C,A,B,26,2,c2m?al+'°':'y')+pl(A,'A',1,-8)+pl(B,'B',1,8)+pl(C,'C',1,0,18)+pl(O,'O',1,10,16));
+return{k:'Merkez açı ile çevre açı arasındaki ilişkiyi kullanır',q:c2m?`Şekildeki çemberde O merkez, m(∠ACB) = ${al}° olduğuna göre m(∠AOB) = <em>x</em> kaç derecedir?`:`Şekildeki çemberde O merkez, m(∠AOB) = ${th}° olduğuna göre m(∠ACB) = <em>y</em> kaç derecedir?`,sv,a:(c2m?th:al)+'',w:c2m?[al,th+10,2*th,180-th]:[th,al+10,180-th,al*3],st:[`Aynı yayı gören merkez açı, çevre açının 2 katıdır`,c2m?`<em>x</em> = 2 · ${al} = <b>${th}</b>°`:`<em>y</em> = ${th} ÷ 2 = <b>${al}</b>°`]}}
+function cem2(r,d){let x,a1,a2,b1,b2,A;do{x=r.i(10,25);a1=r.i(3,5);a2=r.i(1,a1-1);b1=r.i(1,12);b2=(a1-a2)*x+b1;A=a1*x+b1}while(A>90||A<30);
+return{k:'Aynı yayı gören çevre açıların eşitliğini kullanır',q:`Bir çemberde aynı yayı gören iki çevre açının ölçüleri (${ex(a1,b1)})° ve (${ex(a2,b2)})° olduğuna göre bu açılardan büyük olanı kaç derecedir?`,a:''+A,w:[...nm(A),x],st:[`Aynı yayı gören çevre açılar eşittir: ${ex(a1,b1)} = ${ex(a2,b2)}`,`${a1-a2}<em>x</em> = ${b2-b1} ⇒ <em>x</em> = ${x}`,`${a1}·${x} + ${b1} = <b>${A}</b>°`]}}
+function cem3(r,d){const th=r.i(2,7)*10,cx=130,cy=95,pt=cc(78,cx,cy),A=pt(180),B=pt(0),C=pt(2*th),O=[cx,cy];
+return{k:'Çapı gören çevre açının 90° olduğunu kullanır',q:`Şekildeki çemberde [AB] çaptır. m(∠CAB) = ${th}° olduğuna göre m(∠CBA) = <em>x</em> kaç derecedir?`,sv:SV(190,cir(cx,cy,78)+L(...A,...B,.8)+L(...A,...C,1.4)+L(...B,...C,1.4)+AR(A,B,C,24,2,th+'°')+AR(B,A,C,24,2.2,'x')+pl(A,'A',1,-8)+pl(B,'B',1,8)+pl(C,'C',1,0,-8)+pl(O,'O',1,0,16)),a:''+(90-th),w:[th,90+th,180-th,2*th],st:[`[AB] çap olduğundan m(∠ACB) = 90°`,`Üçgenin iç açıları toplamı 180°: <em>x</em> = 180 − 90 − ${th} = <b>${90-th}</b>°`]}}
+function cem4(r,d){const R=r.i(2,10+2*d),th=r.p([30,45,60,90,120,135,150,180,240,270,300]),ar=r()<.4,n=ar?R*R*th:R*th,dn=ar?360:180,u=ar?' cm²':' cm',
+f=x=>fr(n,x,'π')+u,W=ar?[180,720,90,540,270,120]:[360,90,720,270,120,45],cx=130,cy=95,pt=cc(70,cx,cy),e=pt(th),tr=th*Math.PI/180;
+const sec=`M${cx} ${cy}L${cx+70} ${cy}A70 70 0 ${th>180?1:0} 0 ${e[0]} ${e[1]}Z`;
+return{k:ar?'Daire diliminin alanını hesaplar':'Yay uzunluğunu hesaplar',q:`Yarıçapı ${R} cm olan bir çemberde ${th}° lik merkez açının ${ar?'gördüğü daire diliminin alanı':'gördüğü yay uzunluğu'} kaçtır?`,sv:SV(190,`<path class="fl fi" style="--t:1s" d="${sec}"/>`+cir(cx,cy,70)+L(cx,cy,cx+70,cy,.5,'hd')+L(cx,cy,...e,.9,'hd')+AR([cx,cy],[cx+70,cy],e,22,1.2,th+'°')+T(cx+36,cy+16,'r = '+R,1.6)),a:f(dn),w:W.map(f),st:ar?[`Alan = π·r²·θ/360`,`π · ${R}² · ${th}/360 = ${f(360)}`]:[`Yay uzunluğu = 2·π·r·θ/360`,`2π · ${R} · ${th}/360 = ${f(180)}`]}}
+function cem5(r,d){let [x,y,z]=r.p(TR);if(r()<.5)[x,y]=[y,x];const k=r.i(1,3),R=x*k,D=z*k,t=y*k,cx=70,cy=95,ang=Math.acos(R/D),T0=[cx+38*Math.cos(ang),cy-38*Math.sin(ang)].map(v=>+v.toFixed(1)),Pp=[cx+38*D/R,cy];
+return{k:'Çemberin teğetini ve yarıçapla ilişkisini kullanır',q:`Merkezi O, yarıçapı ${R} cm olan çemberin dışındaki bir P noktasından çembere çizilen teğetin değme noktası T'dir. |OP| = ${D} cm olduğuna göre |PT| kaç cm'dir?`,sv:SV(190,cir(cx,cy,38)+L(cx,cy,...T0,.8)+L(cx,cy,...Pp,1.2,'hd')+L(...T0,...Pp,1.8)+T(T0[0]-6,T0[1]-8,'T',1)+T(cx-4,cy+18,'O',1)+T(Pp[0]+6,Pp[1]+16,'P',1)+T(T0[0]+26,T0[1]+22,'90°',2.2)),a:''+t,w:[...nm(t),D-R],st:[`Teğet, değme noktasındaki yarıçapa diktir: OT ⟂ PT`,`|PT| = √(${D}² − ${R}²) = √${D*D-R*R} = <b>${t}</b>`]}}
+/* --- TRİGONOMETRİ --- */
+const DG=[15,30,45,60,75,90,120,135,150,180,210,225,240,270,300,315,330,360],XG=[405,450,540,600,720];
+function tri1(r,d){const th=r.p(d>2?[...DG,...XG]:DG),a=f=>fr(th*f[0]+f[1],f[2],'π'),w=[[1,0,90],[1,0,360],[1,30,180],[1,-15,180],[1,45,180],[1,60,180]].map(q=>fr(th*q[0]+q[1],q[2],'π')).concat(fr(180,th,'π'));
+return{k:'Derece – radyan dönüşümü yapar',q:`<b>${th}°</b> lik açının radyan cinsinden ölçüsü kaçtır?`,sv:uSv(th,th+'°'),a:fr(th,180,'π'),w,st:[`180° = π radyan olduğundan 1° = ${sq('π',180)} radyan`,`${th} · ${sq('π',180)} = <b>${fr(th,180,'π')}</b> radyan`]}}
+function tri2(r,d){const th=r.p(d>2?[...DG,...XG]:DG),F=fr(th,180,'π');
+return{k:'Radyan – derece dönüşümü yapar',q:`${F} radyanlık açının derece cinsinden ölçüsü kaçtır?`,sv:uSv(th,F),a:th+'°',w:[th/2,th*2,th+30,th-30,th+15,th+60].filter(x=>x>0&&Number.isInteger(x)).map(x=>x+'°'),st:[`π radyan = 180° olduğundan π yerine 180° yazılır`,`${F} = ${th}° → <b>${th}°</b>`]}}
+const V={0:'0',5000:sq(1,2),7071:sq('√2',2),8660:sq('√3',2),10000:'1',5774:sq('√3',3),17321:'√3'},vl=v=>(v<-1e-9?'−':'')+V[Math.round(Math.abs(v)*1e4)];
+function tri3(r,d){const base=d>1?[30,45,60,120,135,150,210,225,240,300,315,330,0,90,180,270]:[30,45,60,120,135,150],th=r.p(base)+(d>2?360*r.i(0,1):0);let f=r.p(['sin','cos','tan']);const tm=th%360;if(f=='tan'&&(tm==90||tm==270))f='sin';
+const rd=th*Math.PI/180,s=Math.sin(rd),c=Math.cos(rd),v=f=='sin'?s:f=='cos'?c:s/c,pool=f=='tan'?['0','1','√3',sq('√3',3)]:['0',sq(1,2),sq('√2',2),sq('√3',2),'1'],q=tm==0||tm==180||tm==90||tm==270?'eksenler üzerinde':['I','II','III','IV'][Math.floor(tm/90)]+'. bölgede';
+return{k:'Birim çember üzerinde trigonometrik değerleri bulur',q:`${f} ${fr(th,180,'π')} ifadesinin değeri kaçtır?`,sv:uSv(th,th+'°'),a:vl(v),w:r.s(pool.flatMap(p=>p=='0'?[p]:[p,'−'+p])).filter(x=>x!=vl(v)),st:[`${fr(th,180,'π')} = ${th}°${th>=360?`; ${th-360*Math.floor(th/360)}° ile aynı konumdadır`:''}`,`Birim çemberde bitim noktası (${vl(c)}, ${vl(s)}) ve ${q}`,f=='tan'?`tan = sin ÷ cos = <b>${vl(v)}</b>`:`${f} değeri = <b>${vl(v)}</b>`]}}
+function tri4(r,d){const [p,q,z]=r.p(TR),qd=r.i(1,4),ss=qd<3?1:-1,cs=qd==1||qd==4?1:-1,[S,C]=r()<.5?[p,q]:[q,p],g=r.p(['sin','cos']),tg=r.p(['tan',g=='sin'?'cos':'sin']),
+gv=g=='sin'?ss*S:cs*C,gu=g=='sin'?S:C,ou=g=='sin'?C:S,os=g=='sin'?cs:ss,sv0={sin:[ss*S,z],cos:[cs*C,z],tan:[ss*cs*S,C]},ans=tg=='tan'?fr(ss*cs*S,C):fr((g=='sin'?cs*C:ss*S),z);
+const pool=new Set;[[S,z],[C,z],[S,C],[C,S]].forEach(([a,b])=>{pool.add(fr(a,b));pool.add(fr(-a,b))});
+return{k:'Temel trigonometrik özdeşlikleri kullanır',q:`<em>x</em> açısı ${['I','II','III','IV'][qd-1]}. bölgede ve ${g} <em>x</em> = ${fr(gv,z)} olduğuna göre ${tg} <em>x</em> kaçtır?`,a:ans,w:r.s([...pool]).filter(x=>x!=ans),st:[`sin²<em>x</em> + cos²<em>x</em> = 1 olduğundan ${g=='sin'?'cos':'sin'}²<em>x</em> = 1 − ${sq(gu*gu,z*z)} = ${sq(ou*ou,z*z)}`,`${g=='sin'?'cos':'sin'} <em>x</em> = ±${sq(ou,z)}; ${['I','II','III','IV'][qd-1]}. bölgede işareti ${os>0?'pozitif':'negatif'}`,`${tg} <em>x</em> = <b>${ans}</b>`]}}
+const ID=[['(1 − cos²<em>x</em>) ÷ sin <em>x</em>','sin <em>x</em>','1 − cos²x = sin²x olduğundan sadeleşir'],['(1 − sin²<em>x</em>) ÷ cos <em>x</em>','cos <em>x</em>','1 − sin²x = cos²x olduğundan sadeleşir'],['tan <em>x</em> · cos <em>x</em>','sin <em>x</em>','tan x = sin x ÷ cos x'],['cot <em>x</em> · sin <em>x</em>','cos <em>x</em>','cot x = cos x ÷ sin x'],['sin²<em>x</em> + cos²<em>x</em>','1','temel özdeşlik'],['(1 − sin²<em>x</em>) · tan²<em>x</em>','sin²<em>x</em>','1 − sin²x = cos²x ve cos²x · tan²x = sin²x'],['1 ÷ (1 + tan²<em>x</em>)','cos²<em>x</em>','1 + tan²x = 1 ÷ cos²x'],['(1 − cos²<em>x</em>) ÷ (1 − sin²<em>x</em>)','tan²<em>x</em>','pay sin²x, payda cos²x']],
+PO=['sin <em>x</em>','cos <em>x</em>','tan <em>x</em>','cot <em>x</em>','1','sin²<em>x</em>','cos²<em>x</em>','tan²<em>x</em>'];
+function tri5(r){const [e,a,n]=r.p(ID);return{k:'Trigonometrik ifadeleri özdeşliklerle sadeleştirir',q:`${e} ifadesinin en sade biçimi aşağıdakilerden hangisidir?`,a,w:PO.filter(x=>x!=a),st:[`İpucu: ${n}`,`İfade <b>${a}</b> biçimine sadeleşir`]}}
+const GEN=[['ist',ist1],['ist',ist2],['ist',ist3],['ist',ist4],['nit',nit1],['nit',nit2],['dor',dor1],['dor',dor2],['dor',dor3],['dor',dor4],['dor',dor5],['cem',cem1],['cem',cem2],['cem',cem3],['cem',cem4],['cem',cem5],['tri',tri1],['tri',tri2],['tri',tri3],['tri',tri4],['tri',tri5]];
+const TP={ist:'İstatistik ve Veri Analizi',nit:'Nitel ve Nicel Değişkenler',dor:'Geometrik Şekiller ve Dörtgenler',cem:'Çember ve Daire',tri:'Trigonometri'},DL=['','Kolay','Orta','Zor'];
+function build(d){const r=mkR(d.s),q=GEN[d.g][1](r,d.d),o=mc(r,q.a,q.w);return{...q,t:GEN[d.g][0],o:o.o,ai:o.ai,d}}
+//UI
+let S={f:'all',d:0,qs:[],i:0,res:[],mode:'set',seed:0,locked:false,cur:null};
+const LS='m11-yanlis',ld=()=>{try{return JSON.parse(localStorage.getItem(LS))||[]}catch(e){return[]}},sv=a=>{try{localStorage.setItem(LS,JSON.stringify(a))}catch(e){}},ky=d=>d.g+'.'+d.s+'.'+d.d,cnt=()=>$('#bn').textContent=ld().length;
+const addW=d=>{const a=ld();if(!a.some(x=>ky(x)==ky(d)))a.push(d);sv(a);cnt()},delW=d=>{sv(ld().filter(x=>ky(x)!=ky(d)));cnt()};
+function mkSet(seed){const r=mkR(seed),T=Object.keys(TP),ts=S.f=='all'?r.s([...T,...T]):Array(10).fill(S.f),out=[],seen=new Set;
+for(const t of ts){const ids=GEN.map((g,i)=>g[0]==t?i:-1).filter(i=>i>=0);let d,q;for(let k=0;k<6;k++){d={g:r.p(ids),s:r.i(1,2147483646),d:S.d||r.i(1,3)};q=build(d).q;if(!seen.has(q))break}seen.add(q);out.push(d)}return out}
+function start(seed){S.seed=seed||Math.floor(Math.random()*2147483646)+1;S.qs=mkSet(S.seed);S.i=0;S.res=[];S.mode='set';$('#sd').value=S.seed;show()}
+function dots(){const e=$('.dots');if(e)e.innerHTML=S.qs.map((_,i)=>`<i class="${i<S.res.length?(S.res[i].ok?'g':'x'):i==S.i?'n':''}"></i>`).join('')}
+const sc=()=>$('#fb').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'nearest'});
+function show(){const d=S.qs[S.i],q=S.cur=build(d);S.locked=false;
+m.innerHTML=`<div class=dots></div><article class="cd in"><div class=tg><span class=t>${TP[q.t]}</span><span class=k>${q.k}</span><span class="d${d.d}">${DL[d.d]}</span><span>${S.i+1}/${S.qs.length}${S.mode=='defter'?' · defter':''}</span></div><div class=sv>${q.sv||''}</div><p class=q>${q.q}</p><div class=os>${q.o.map((o,i)=>`<button class=o data-i=${i}><b>${'ABCD'[i]}</b><span>${o}</span></button>`).join('')}</div><div id=fb></div></article>`;
+dots();m.querySelectorAll('.o').forEach(b=>b.onclick=()=>pick(+b.dataset.i));window.scrollTo({top:0})}
+function pick(i){if(S.locked)return;S.locked=true;const q=S.cur,ok=i==q.ai,bs=[...document.querySelectorAll('.o')];bs[q.ai].classList.add('ok');if(!ok)bs[i].classList.add('bad');
+S.res.push({ok,t:q.t,d:q.d.d});if(ok){if(S.mode=='defter')delW(q.d)}else addW(q.d);$('.cd').classList.add(ok?'win':'lose');dots();
+$('#fb').innerHTML=`<div class="vd ${ok?'g':'x'}">${ok?'Doğru!':'Yanlış. Doğru cevap '+'ABCD'[q.ai]+' şıkkı'}</div><div class=sol><h3>Adım adım çözüm</h3>${q.st.map((s,j)=>`<p class=st style="--i:${j}">${s}</p>`).join('')}</div><button class="b p nx" id=nx>${S.i<S.qs.length-1?'Sonraki soru':'Özeti gör'}</button>`;
+$('#nx').onclick=next;sc()}
+function next(){S.i++;S.i>=S.qs.length?summary():show()}
+function summary(){const n=S.res.length,c=S.res.filter(x=>x.ok).length,p=Math.round(c/n*100),by={};S.res.forEach(x=>{by[x.t]=by[x.t]||[0,0];by[x.t][1]++;if(x.ok)by[x.t][0]++});
+m.innerHTML=`<article class="cd in"><h2>Oturum özeti</h2><div class=sm2><svg viewBox="0 0 120 120"><circle cx=60 cy=60 r=50 stroke="#27382f"/><circle class=rg pathLength=100 cx=60 cy=60 r=50 style="stroke-dashoffset:${100-p}" transform="rotate(-90 60 60)"/><text x=60 y=69>${c}/${n}</text></svg><div><p style="margin:0;font:600 19px Fraunces,serif">${p>=90?'Çok iyi, bu konular oturmuş.':p>=60?'İyi gidiyorsun; yanlışlara bir göz at.':'Bu set zorladı; yanlış defterinde tekrar edebilirsin.'}</p><p style="margin:4px 0;color:var(--mu)">Tohum: ${S.seed} · Yanlışlar deftere eklendi</p></div></div>${Object.keys(by).map(t=>`<div class=bt><span>${TP[t]}</span><div><i style="width:${by[t][0]/by[t][1]*100}%"></i></div><span>${by[t][0]}/${by[t][1]}</span></div>`).join('')}<div class=row><button class="b p" id=a1>Yeni set</button><button class=b id=a2>Yanlışlarımı çöz</button></div></article>`;
+$('#a1').onclick=()=>start();$('#a2').onclick=dfStart}
+function dfStart(){const a=ld();if(!a.length){defter();return}S.qs=a.slice(0,15);S.i=0;S.res=[];S.mode='defter';show()}
+function defter(){const a=ld();m.innerHTML=`<article class="cd in"><h2>Yanlış defteri</h2>${a.length?`<div>${a.map((d,i)=>{const q=build(d);return`<div class=li><div><span class=t>${TP[q.t]} · ${DL[d.d]}</span><p>${q.q}</p></div><button class="b sm" data-x=${i}>Sil</button></div>`}).join('')}</div><div class=row><button class="b p" id=ds>Hepsini yeniden çöz</button><button class=b id=dc>Defteri temizle</button></div>`:'<p>Defter boş. Yanlış yaptığın sorular burada birikir; doğru çözdükçe silinir.</p><div class=row><button class="b p" id=a1>Yeni set başlat</button></div>'}</article>`;
+m.querySelectorAll('[data-x]').forEach(b=>b.onclick=()=>{const a=ld();a.splice(+b.dataset.x,1);sv(a);cnt();defter()});
+if(a.length){$('#ds').onclick=dfStart;$('#dc').onclick=()=>{sv([]);cnt();defter()}}else $('#a1').onclick=()=>start()}
+$('#tb').innerHTML=`<button class="c on" data-f=all>Tümü</button>${Object.keys(TP).map(t=>`<button class=c data-f=${t}>${TP[t]}</button>`).join('')}<select id=df aria-label=Zorluk><option value=0>Karışık zorluk</option><option value=1>Kolay</option><option value=2>Orta</option><option value=3>Zor</option></select><input id=sd inputmode=numeric aria-label="Tohum"><button class="b p" id=ns>Yeni set</button>`;
+document.querySelectorAll('.c').forEach(b=>b.onclick=()=>{document.querySelectorAll('.c').forEach(x=>x.classList.remove('on'));b.classList.add('on');S.f=b.dataset.f;start()});
+$('#df').onchange=e=>{S.d=+e.target.value;start()};$('#ns').onclick=()=>start();$('#bk').onclick=defter;
+$('#sd').onkeydown=e=>{if(e.key=='Enter'){const v=parseInt(e.target.value);start(v>0?v:0)}};
+document.addEventListener('keydown',e=>{if(e.target.tagName=='INPUT')return;if('1234'.includes(e.key)&&e.key)pick(+e.key-1);if(e.key=='Enter'&&S.locked&&$('#nx'))next()});
+cnt();start();
+</script>
+<script>
+/* ===== ONLINE ODA (PeerJS) · Host yetkili ===== */
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $o=id=>document.getElementById(id),VER=1,TO=30000,AL='ABCDEFGHJKMNPQRSTUVWXYZ23456789',SIG='Sinyal sunucusuna (0.peerjs.com) ulaşılamadı. Ağ, güvenlik duvarı ya da sayfanın güvenlik politikası bağlantıyı engelliyor olabilir. Dosyayı HTTPS ile (ör. GitHub Pages) açıp tekrar dene.';
+const OL={on:false,host:false,peer:null,conn:null,code:'',name:'',key:'',seq:0,s:null,qid:null,my:null,evn:0,left:false,tries:0,pre:''};let G=null,tmr=null;
+try{OL.name=localStorage.getItem('m11-ad')||''}catch(e){}
+document.body.insertAdjacentHTML('beforeend','<div id=nb></div><div class=ov id=ov><div class=md id=md></div></div>');
+function banner(t,g){const n=$o('nb');n.style.display=t?'block':'none';n.className=g?'g':'';n.textContent=t||''}
+function er(t){const e=$o('olmsg');e?e.textContent=t:banner(t)}
+function loadPeer(cb){if(window.Peer)return cb();const U=['https://cdn.jsdelivr.net/npm/peerjs@1.5.4/dist/peerjs.min.js','https://cdnjs.cloudflare.com/ajax/libs/peerjs/1.5.4/peerjs.min.js','https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js'];let i=0;er('PeerJS yükleniyor…');const t=()=>{if(i>=U.length)return cb('PeerJS kütüphanesi yüklenemedi (jsDelivr, cdnjs ve unpkg denendi). İnternet bağlantını ve reklam/gizlilik engelleyicilerini kontrol et; sayfayı HTTPS ile (ör. GitHub Pages) aç.');const s=document.createElement('script');s.src=U[i++];s.onload=()=>window.Peer?(er(''),cb()):t();s.onerror=t;document.head.appendChild(s)};t()}
+const nameVal=d=>($o('on').value.trim().slice(0,16))||d;
+const link=()=>location.href.split(/[?#]/)[0]+'?room='+OL.code;
+function cp(t,b){const f=()=>{const o=b.textContent;b.textContent='Kopyalandı';setTimeout(()=>b.textContent=o,1200)};(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(f,()=>{const l=$o('lk');l.value=t;l.select();try{document.execCommand('copy')}catch(e){}f()})}
+function mdRender(){const md=$o('md');
+if(!OL.on){md.innerHTML=`<button class="b sm" id=x style="position:absolute;right:12px;top:12px" aria-label=Kapat>✕</button><h2>Online oda</h2><p class=p2 style="margin:0">İki kişi aynı soruda yarışır: ilk doğru +10 / +15 / +20 (zorluğa göre), yanlış −5.</p><label>Adınız</label><input id=on maxlength=16 placeholder="Boşsa Misafir-1 / Misafir-2" value="${esc(OL.name)}"><label>Oda kur (Host)</label><select id=ot><option value=all>Tüm konular</option>${Object.keys(TP).map(t=>`<option value=${t}>${TP[t]}</option>`).join('')}</select><button class="b p" style="width:100%;margin-top:8px" id=mk>Oda kur</button><label>Odaya katıl</label><input id=oc placeholder="Oda kodu" maxlength=5 style="text-transform:uppercase" value="${esc(OL.pre)}"><button class=b style="width:100%;margin-top:8px" id=jn>Odaya katıl</button><div id=olmsg class=er></div><p class=p2>Not: Bağlantı için sayfayı HTTPS (ör. GitHub Pages) veya localhost üzerinden aç. Sunucu kurmak gerekmez ama PeerJS’in ücretsiz sinyal sunucusuna internet erişimi lazımdır.</p>`;
+$o('x').onclick=()=>$o('ov').classList.remove('on');$o('mk').onclick=()=>{er('');const n=nameVal('Misafir-1');OL.name=n;sn(n);loadPeer(e=>e?er(e):hostOpen(n,$o('ot').value))};
+$o('jn').onclick=()=>{er('');const c=$o('oc').value.trim().toUpperCase();if(c.length<4)return er('Oda kodunu gir.');const n=nameVal('Misafir-2');sn(n);joinRoom(c,n)};return}
+const s=OL.s,pl=s?s.pl:[],lob=!s||s.phase==='lobby';
+md.innerHTML=`<button class="b sm" id=x style="position:absolute;right:12px;top:12px" aria-label=Kapat>✕</button><h2>Oda</h2><div class=code>${OL.code}</div><div class=row style="margin-top:0"><button class=b id=c1>Kodu kopyala</button><button class=b id=c2>Linki kopyala</button></div><input readonly id=lk value="${esc(link())}" style="margin-top:8px"><label>Masa</label>${pl.map(p=>`<div class=pr><span>${esc(p.n)}</span><span style="color:${p.on?'var(--gr)':'var(--rd)'}">${p.on?'bağlı':'bağlantı yok'}</span></div>`).join('')||'<div class=pr>…</div>'}${lob?(OL.host?`<button class="b p" style="width:100%;margin-top:12px" id=go ${pl.length<2?'disabled':''}>${pl.length<2?'Rakip bekleniyor…':'Yarışı başlat'}</button>`:'<p class=p2>Host yarışı başlatınca soru açılır.</p>'):'<p class=p2>Yarış sürüyor.</p>'}<button class=b style="width:100%;margin-top:10px" id=lv>Odadan çık</button>`;
+$o('x').onclick=()=>$o('ov').classList.remove('on');$o('c1').onclick=e=>cp(OL.code,e.target);$o('c2').onclick=e=>cp(link(),e.target);$o('lv').onclick=leave;if($o('go'))$o('go').onclick=startGame}
+function sn(n){try{localStorage.setItem('m11-ad',n)}catch(e){}}
+/* --- HOST --- */
+function hostOpen(nm,f){OL.code=Array.from({length:5},()=>AL[Math.random()*AL.length|0]).join('');const p=new Peer('m11-'+OL.code);OL.peer=p;OL.left=false;let ok=0;
+const tm=setTimeout(()=>{if(!ok){er(SIG);try{p.destroy()}catch(e){}}},12000);
+p.on('open',()=>{ok=1;clearTimeout(tm);OL.on=true;OL.host=true;G={code:OL.code,f,pl:[{key:'host',name:nm,score:0,on:true,conn:null}],phase:'lobby',seq:0,ev:null,evn:0,rid:0};$o('ob').textContent='Online · '+OL.code;clearInterval(tmr);tmr=setInterval(tick,250);bc()});
+p.on('connection',c=>{c.on('data',d=>hData(c,d));c.on('close',()=>hDrop(c));c.on('error',()=>hDrop(c))});
+p.on('disconnected',()=>{try{p.reconnect()}catch(e){}});
+p.on('error',e=>{clearTimeout(tm);if(e.type==='unavailable-id'&&!ok){try{p.destroy()}catch(x){}hostOpen(nm,f)}else if(!ok)er(SIG+' ('+e.type+')');else banner('Sinyal bağlantısı sorunu: '+e.type)})}
+function hData(c,d){if(!d||d.version!==VER||!G)return;
+if(d.type==='join'){let p=G.pl.find(x=>x.key===d.key);if(p){p.conn=c;p.on=true;banner(null)}else if(G.phase==='lobby'&&G.pl.length<2){let n=String(d.name||'').trim().slice(0,16)||'Misafir-2';if(n===G.pl[0].name)n+=' (2)';G.pl.push({key:String(d.key).slice(0,24),name:n,score:0,on:true,conn:c})}else{c.send({type:'full',version:VER});setTimeout(()=>c.close(),300);return}bc()}
+else if(d.type==='answer'){const i=G.pl.findIndex(x=>x.conn===c);if(i>0&&Number.isInteger(d.choice)&&d.choice>=0&&d.choice<4)hAnswer(i,d.questionId,d.choice)}}
+function hDrop(c){if(!G)return;const p=G.pl.find(x=>x.conn===c);if(!p)return;if(G.phase==='lobby')G.pl=G.pl.filter(x=>x!==p);else{p.on=false;banner(p.name+' bağlantısı koptu, bekleniyor…')}bc()}
+function evt(kind,name,delta){G.evn++;G.ev={n:G.evn,kind,name,delta,qid:G.qid,serverTimestamp:Date.now()}}
+function hAnswer(i,qid,ch){if(!G||G.phase!=='play'||qid!==G.qid||G.ans[i]!==undefined)return;const p=G.pl[i];G.ans[i]=ch;
+if(ch===G.q.ai){const dl=[10,15,20][G.desc.d-1];p.score+=dl;evt('win',p.name,dl);G.phase='reveal';G.ai=G.q.ai;G.nx=4500}
+else{p.score-=5;evt('wrong',p.name,-5);if(G.ans.every(a=>a!==undefined)){evt('both','',-5);G.phase='reveal';G.ai=G.q.ai;G.nx=5500}}bc()}
+function tick(){if(!G||!OL.host)return;if(G.phase==='play'){if(G.pl.length<2||G.pl.some(p=>!p.on))return;G.rem-=250;if(G.rem<=0){evt('timeout','',0);G.phase='reveal';G.ai=G.q.ai;G.nx=5000;bc()}else if(G.rem%1000===0)bc()}else if(G.phase==='reveal'){G.nx-=250;if(G.nx<=0)nextQ()}}
+function startGame(){if(G.pl.length<2)return;S.f=G.f;S.d=0;G.qs=mkSet(Math.floor(Math.random()*2e9)+1);G.qi=-1;G.rid++;G.pl.forEach(p=>p.score=0);G.ev=null;nextQ()}
+function nextQ(){G.qi++;if(G.qi>=G.qs.length){G.phase='end';return bc()}G.desc=G.qs[G.qi];G.q=build(G.desc);G.qid=G.code+'-'+G.rid+'-'+G.qi;G.ans=[undefined,undefined];G.rem=TO;G.phase='play';bc()}
+const stFor=()=>({type:'state',version:VER,seq:G.seq,serverTimestamp:Date.now(),room:G.code,phase:G.phase,topic:G.f,pl:G.pl.map(p=>({n:p.name,s:p.score,on:p.on})),qid:G.qid,qi:G.qi,total:G.qs?G.qs.length:0,desc:G.desc,rem:G.rem,locked:G.phase!=='play',ans:(G.ans||[]).map(a=>a!==undefined),ai:G.phase==='reveal'||G.phase==='end'?G.ai:null,ev:G.ev,anim:G.qid});
+function bc(){G.seq++;const s=stFor();G.pl.forEach(p=>{if(p.conn&&p.on)try{p.conn.send(s)}catch(e){}});olRender(s)}
+/* --- CLIENT --- */
+function joinRoom(code,nm,re){if(!re){OL.left=false;OL.code=code;OL.name=nm;OL.tries=0;OL.key=OL.key||Math.random().toString(36).slice(2)+Date.now().toString(36)}
+loadPeer(err=>{if(err)return re?0:er(err);const p=new Peer();OL.peer=p;let ok=0;const tm=setTimeout(()=>{if(!ok&&!re){er(SIG);try{p.destroy()}catch(e){}}},12000);
+p.on('open',()=>{const c=p.connect('m11-'+code,{reliable:true});OL.conn=c;
+c.on('open',()=>{ok=1;clearTimeout(tm);OL.on=true;OL.host=false;OL.seq=0;OL.tries=0;clearInterval(OL.rt);banner(re?'Yeniden bağlandı':null,1);setTimeout(()=>banner(null),1500);$o('ob').textContent='Online · '+code;c.send({type:'join',version:VER,name:nm,key:OL.key});mdRender()});
+c.on('data',d=>{if(!d||d.version!==VER)return;if(d.type==='full'){leave();er('Oda dolu veya yarış başlamış.')}else if(d.type==='state'&&d.seq>OL.seq){OL.seq=d.seq;olRender(d)}});c.on('close',lost);c.on('error',lost)});
+p.on('error',e=>{clearTimeout(tm);if(!ok&&!re)er(e.type==='peer-unavailable'?'Oda bulunamadı. Kodu kontrol et; host sayfası açık olmalı.':SIG+' ('+e.type+')');else lost()})})}
+function lost(){if(!OL.on||OL.host||OL.left||OL.lt)return;OL.lt=1;setTimeout(()=>OL.lt=0,1500);banner('Bağlantı koptu — yeniden bağlanılıyor…');clearInterval(OL.rt);OL.rt=setInterval(()=>{if(OL.left)return;if(++OL.tries>10)return banner('Oda kapanmış olabilir. Online Oda → Odadan çık ile ayrıl.');try{OL.peer.destroy()}catch(e){}joinRoom(OL.code,OL.name,true)},4000)}
+function leave(){OL.left=true;clearInterval(OL.rt);clearInterval(tmr);try{OL.peer&&OL.peer.destroy()}catch(e){}Object.assign(OL,{on:false,host:false,peer:null,conn:null,s:null,qid:null,my:null,seq:0,evn:0});G=null;document.body.classList.remove('onl');$o('bk').disabled=false;$o('ob').textContent='Online Oda';banner(null);mdRender();start()}
+/* --- ORTAK EKRAN --- */
+function olRender(s){OL.s=s;document.body.classList.add('onl');$o('bk').disabled=true;
+if(s.phase==='lobby'){OL.qid=null;$o('ov').classList.add('on');mdRender();return}
+if($o('ov').classList.contains('on')&&$o('go')||s.phase==='play'&&OL.qid!==s.qid)$o('ov').classList.remove('on');
+if(s.phase==='end'){OL.qid=null;return endUI(s)}
+if(OL.qid!==s.qid){OL.qid=s.qid;OL.my=null;OL.fbk='';OL.q=build(s.desc);card(s)}upd(s)}
+function card(s){const q=OL.q,d=s.desc;m.innerHTML=`<div class=sb id=sb></div><div class=tm><i id=tmb></i></div><article class="cd in" id=oc2><div class=tg><span class=t>${TP[q.t]}</span><span class=k>${q.k}</span><span class="d${d.d}">${DL[d.d]} · +${[10,15,20][d.d-1]}</span><span>${s.qi+1}/${s.total}</span></div><div class=sv>${q.sv||''}</div><p class=q>${q.q}</p><div class=os>${q.o.map((o,i)=>`<button class=o data-i=${i}><b>${'ABCD'[i]}</b><span>${o}</span></button>`).join('')}</div><div id=fb></div></article>`;m.querySelectorAll('.o').forEach(b=>b.onclick=()=>pick(+b.dataset.i));window.scrollTo({top:0})}
+function upd(s){const me=OL.host?0:1,ph=s.phase,e=s.ev&&s.ev.qid===s.qid?s.ev:null,my=s.pl[me]?s.pl[me].n:'';
+if(ph==='play'&&!s.ans[me]&&OL.my!=null&&Date.now()-OL.at>3000)OL.my=null;
+$o('sb').innerHTML=s.pl.map((p,i)=>`<div class="${i==me?'me':''} ${p.on?'':'dn'}"><span>${esc(p.n)}${i==me?' (sen)':''}${s.ans[i]&&ph==='play'?' ✓':''}${p.on?'':' ⚠'}</span><b class="${p.s<0?'neg':''}">${p.s}</b></div>`).join('');
+$o('tmb').style.width=(ph==='play'?s.rem/TO*100:0)+'%';
+const bs=[...m.querySelectorAll('.o')];bs.forEach((b,i)=>{b.classList.toggle('sel',ph==='play'&&OL.my===i);b.classList.toggle('dis',ph!=='play'||!!s.ans[me])});
+if(ph==='reveal'){bs[s.ai].classList.add('ok');if(OL.my!=null&&OL.my!==s.ai)bs[OL.my].classList.add('bad')}
+let msg='',g=0;if(e){const n=esc(e.name);msg=e.kind=='win'?`${n} ilk doğru yanıtı verdi: +${e.delta} puan`:e.kind=='wrong'?`${n} yanlış yaptı: −5 puan`:e.kind=='both'?'İkisi de bilemedi: ikisine de −5 puan':'Süre doldu, kimse bilemedi';g=e.kind=='win'&&e.name===my}
+const k=ph+(e?e.n:0);if(k!==OL.fbk){OL.fbk=k;$o('fb').innerHTML=(msg?`<div class="vd ${g?'g':'x'}">${msg}</div>`:'')+(ph==='reveal'?`<div class=sol><h3>Adım adım çözüm</h3>${OL.q.st.map((x,j)=>`<p class=st style="--i:${j}">${x}</p>`).join('')}</div><p style="color:var(--mu);font-size:14px">Sonraki soru birazdan açılacak…</p>`:'');if(ph==='reveal')sc()}
+if(e&&e.n!==OL.evn){OL.evn=e.n;const c=$o('oc2'),good=e.kind=='win'&&e.name===my;c.classList.remove('win','lose');void c.offsetWidth;if(e.kind=='win'||e.name===my)c.classList.add(good?'win':'lose')}}
+function olPick(i){const s=OL.s,me=OL.host?0:1;if(!s||s.phase!=='play'||s.ans[me]||OL.my!=null)return;OL.my=i;OL.at=Date.now();upd(s);if(OL.host)hAnswer(0,s.qid,i);else try{OL.conn.send({type:'answer',version:VER,questionId:s.qid,name:OL.name,choice:i})}catch(e){OL.my=null;banner('Cevap gönderilemedi; bağlantıyı kontrol et.')}}
+function endUI(s){const o=s.pl.map(p=>p).sort((a,b)=>b.s-a.s),tie=o[0].s===o[1].s;m.innerHTML=`<article class="cd in"><h2>Yarış bitti</h2><p class=q>${tie?'Berabere!':esc(o[0].n)+' kazandı!'}</p>${s.pl.map(p=>`<div class=pr><span>${esc(p.n)}</span><b style="font:700 24px Fraunces,serif;color:${p.s<0?'var(--rd)':'var(--gr)'}">${p.s}</b></div>`).join('')}<div class=row>${OL.host?'<button class="b p" id=ra>Tekrar oyna</button>':'<p style="color:var(--mu);margin:0">Host yeni tur başlatabilir.</p>'}<button class=b id=lv2>Odadan çık</button></div></article>`;$o('lv2').onclick=leave;if($o('ra'))$o('ra').onclick=()=>{G.phase='lobby';bc()}}
+const _pk=pick;pick=function(i){OL.on?olPick(i):_pk(i)};
+$o('ob').onclick=()=>{mdRender();$o('ov').classList.add('on')};$o('ov').onclick=e=>{if(e.target.id==='ov')$o('ov').classList.remove('on')};
+const rc=(new URLSearchParams(location.search).get('room')||'').toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,5);if(rc){OL.pre=rc;mdRender();$o('ov').classList.add('on')}
+</script></body></html>
